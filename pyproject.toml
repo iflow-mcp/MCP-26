@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_MCP"
+version = "1.0.0"
+description = "A Python-based flow for securities analysis using the Model Context Protocol (MCP)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp",
+    "yfinance",
+    "pandas",
+    "numpy",
+    "pydantic"
+]
+
+[project.scripts]
+iflow-mcp-MCP = "server_simple:main"
+
+[tool.setuptools]
+py-modules = ["server_simple"]

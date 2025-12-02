@@ -84,12 +84,12 @@ import yfinance as yf
 from mcp.server.fastmcp import FastMCP, Image as MCPImage
 
 import aiohttp
-import talib
+# import talib  # Commented out due to installation issues
 
 
-import openbb
-from openbb import obb
-from openbb_core.app.model.obbject import OBBject
+# import openbb
+# from openbb import obb
+# from openbb_core.app.model.obbject import OBBject  # Commented out due to installation issues
 
 class MarketData:
     """Handles all market data fetching operations."""
